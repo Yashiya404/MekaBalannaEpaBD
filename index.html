@@ -1184,7 +1184,7 @@
         const oy = rect.top + rect.height * 0.45;
 
         // 10 Balloons
-        for (let i = 0; i < 500; i++) {
+        for (let i = 0; i < 100; i++) {
           const el = document.createElement("div");
           el.className = "burst-item burst-balloon";
           const [col, dark] = balloonPalette[i % balloonPalette.length];
@@ -1205,7 +1205,7 @@
         }
 
         // 20 Birds
-        for (let i = 0; i < 500; i++) {
+        for (let i = 0; i < 100; i++) {
           const el = document.createElement("div");
           el.className = "burst-item burst-bird";
           el.textContent = i % 2 ? "🕊️" : "🐦";
@@ -1226,7 +1226,7 @@
         }
 
         // 30 Butterflies
-        for (let i = 0; i < 500; i++) {
+        for (let i = 0; i < 100; i++) {
           const el = document.createElement("div");
           el.className = "burst-item burst-butterfly";
           el.textContent = "🦋";
