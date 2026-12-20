@@ -1549,7 +1549,7 @@
 
       again.addEventListener("click", () => {
         againClicks++;
-        if (againClicks === 3) {
+        if (againClicks === 2) {
           // 3rd click: only the Love You message
           wish.classList.add("love-only");
           sinhalaMessage.hidden = true;
@@ -1589,7 +1589,7 @@
         if (window.resetGift) window.resetGift();
 
         // Again click 2 -> gift box, otherwise -> cake
-        const useGift = againClicks === 2;
+        const useGift = againClicks === 1;
         giftSection.hidden = !useGift;
         cakeSection.hidden = useGift;
 
