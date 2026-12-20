@@ -1184,7 +1184,7 @@
         const oy = rect.top + rect.height * 0.45;
 
         // 10 Balloons
-        for (let i = 0; i < 10; i++) {
+        for (let i = 0; i < 500; i++) {
           const el = document.createElement("div");
           el.className = "burst-item burst-balloon";
           const [col, dark] = balloonPalette[i % balloonPalette.length];
@@ -1205,7 +1205,7 @@
         }
 
         // 20 Birds
-        for (let i = 0; i < 20; i++) {
+        for (let i = 0; i < 500; i++) {
           const el = document.createElement("div");
           el.className = "burst-item burst-bird";
           el.textContent = i % 2 ? "🕊️" : "🐦";
@@ -1226,7 +1226,7 @@
         }
 
         // 30 Butterflies
-        for (let i = 0; i < 30; i++) {
+        for (let i = 0; i < 500; i++) {
           const el = document.createElement("div");
           el.className = "burst-item burst-butterfly";
           el.textContent = "🦋";
@@ -1612,7 +1612,7 @@
         cctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
         for (let i = particles.length - 1; i >= 0; i--) {
           const p = particles[i];
-          p.x += p.vx;
+          p.x += p.vx; 
           p.y += p.vy;
           p.vy += 0.22;
           p.life--;
